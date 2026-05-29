@@ -1,0 +1,19 @@
+{
+  "todos": [
+    {
+      "id": 1,
+      "text": "Buy groceries",
+      "completed": false
+    },
+    {
+      "id": 2,
+      "text": "Read React documentation",
+      "completed": true
+    },
+    {
+      "id": 3,
+      "text": "Build a styled todo app",
+      "completed": false
+    }
+  ]
+}
